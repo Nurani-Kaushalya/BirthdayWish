@@ -238,7 +238,8 @@ h2 span { color: var(--pink); }
 .lightbox button { position:absolute; right:25px; top:20px; color:white; background:none; border:0; font-size:2.5rem; }
 
 @media (max-width: 800px) {
-  .panel { padding:65px 18px 85px; }
+  .panel { min-height:100svh; padding:48px 18px calc(72px + env(safe-area-inset-bottom)); }
+  .welcome-content { width:100%; }
   .gallery { grid-template-columns:repeat(2,1fr); gap:14px; }
   .countdown div { width:72px; }
   .section-dots { right:10px; }
@@ -247,19 +248,42 @@ h2 span { color: var(--pink); }
   .timeline-heart { grid-column:1; grid-row:1; width:42px;height:42px; }
   .timeline-item:nth-child(n) .timeline-card { grid-column:2; grid-row:1; text-align:left; }
   .balloons i { font-size:2.5rem; }
+  .magic-button, .text-button { min-height:48px; }
+  .letter-card { padding:28px 22px; }
 }
 @media (max-width: 480px) {
-  h1 { font-size:3.7rem; }
-  h2 { font-size:2.8rem; }
+  body { -webkit-text-size-adjust:100%; }
+  .panel { padding:38px 14px calc(82px + env(safe-area-inset-bottom)); }
+  h1 { font-size:clamp(3rem,15vw,3.7rem); }
+  h2 { font-size:clamp(2.25rem,12vw,2.8rem); }
+  .intro { font-size:1.15rem; }
   .countdown { gap:6px; }
-  .countdown div { width:68px; padding:10px 4px; }
+  .countdown div { width:calc((100vw - 52px) / 4); max-width:68px; padding:10px 3px; }
   .countdown strong { font-size:1.7rem; }
-  .gallery { gap:10px; }
+  .gallery { gap:10px; margin:28px 0; }
+  .gallery figure { padding:7px 7px 12px; }
   .gallery figcaption { font-size:1.05rem; }
   .envelope-wrap { height:280px; }
+  .envelope { height:220px; }
   .cake { transform:scale(.85); margin-left:calc(50% - 150px); }
-  .music-control { right:14px; bottom:14px; }
+  .music-control { right:14px; bottom:calc(14px + env(safe-area-inset-bottom)); }
   .section-dots { display:none; }
+  .letter-card { padding:24px 18px; }
+  .letter-text { min-height:220px; }
+  .timeline { margin:35px auto; }
+  .timeline-card { padding:16px; }
+  .lightbox img { max-width:94vw; max-height:82vh; border-width:7px; }
+  .lightbox button { right:12px; top:calc(8px + env(safe-area-inset-top)); }
+}
+
+@media (max-width: 360px) {
+  .panel { padding-inline:10px; }
+  h1 { font-size:2.85rem; }
+  h2 { font-size:2.15rem; }
+  .countdown strong { font-size:1.5rem; }
+  .countdown small { font-size:.5rem; }
+  .gallery figcaption { font-size:.95rem; }
+  .envelope { height:200px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
