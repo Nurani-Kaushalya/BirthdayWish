@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160D29">
+  <title>Happy Birthday, Sudu Ayya ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <button class="music-control" id="music-toggle" type="button" aria-label="Play romantic music">
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <audio id="birthday-music" loop preload="none">
+    <source src="music/birthday-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main id="experience">
+    <section class="panel welcome active" id="welcome" data-label="Welcome">
+      <div class="floating-symbols" aria-hidden="true"></div>
+      <div class="welcome-content reveal">
+        <p class="eyebrow">A little universe made for you</p>
+        <h1>Hey <span>Sudu Ayya</span>... <b>❤️</b></h1>
+        <p class="intro">I made a little something special just for you.</p>
+        <div class="countdown" aria-label="Countdown to birthday">
+          <div><strong id="days">0</strong><small>Days</small></div>
+          <div><strong id="hours">0</strong><small>Hours</small></div>
+          <div><strong id="minutes">0</strong><small>Minutes</small></div>
+          <div><strong id="seconds">0</strong><small>Seconds</small></div>
+        </div>
+        <p class="countdown-note" id="countdown-note">Until your special day · Asia/Colombo</p>
+        <button class="magic-button" type="button" data-next="envelope">Open Your Surprise <span>💌</span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="envelope" data-label="A Letter">
+      <div class="section-shell narrow">
+        <p class="eyebrow">A secret delivery</p>
+        <h2>Someone has a special message for you...</h2>
+        <div class="envelope-wrap">
+          <button class="envelope" id="envelope-button" type="button" aria-label="Open envelope">
+            <span class="envelope-back"></span>
+            <span class="envelope-letter">For my favourite person</span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="seal">❤️</span>
+          </button>
+        </div>
+        <button class="magic-button hidden" id="read-letter" type="button" data-next="letter">Read My Letter <span>❤️</span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="letter" data-label="My Letter">
+      <div class="section-shell">
+        <article class="letter-card">
+          <p class="letter-flourish">✦</p>
+          <h2>To My Sudu Ayya <span>❤️</span></h2>
+          <div class="letter-text" id="typed-letter"></div>
+          <button class="text-button" type="button" data-next="memories">See Our Beautiful Memories <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="memories" data-label="Memories">
+      <div class="section-shell wide">
+        <p class="eyebrow">Captured in our hearts</p>
+        <h2>Our Beautiful Memories <span>📸</span></h2>
+        <p class="section-lead">Every moment with you is a memory I want to keep forever. ❤️</p>
+        <div class="gallery" id="gallery">
+          <figure><img src="images/photo1.jpg" alt="Memory 1"><figcaption>Our favorite smile</figcaption></figure>
+          <figure><img src="images/photo2.jpg" alt="Memory 2"><figcaption>One magical day</figcaption></figure>
+          <figure><img src="images/photo3.jpg" alt="Memory 3"><figcaption>My happy place</figcaption></figure>
+          <figure><img src="images/photo4.jpg" alt="Memory 4"><figcaption>A moment to treasure</figcaption></figure>
+          <figure><img src="images/photo5.jpg" alt="Memory 5"><figcaption>Always better together</figcaption></figure>
+          <figure><img src="images/photo6.jpg" alt="Memory 6"><figcaption>Your beautiful laugh</figcaption></figure>
+          <figure><img src="images/photo7.jpg" alt="Memory 7"><figcaption>A memory I keep</figcaption></figure>
+          <figure><img src="images/photo8.jpg" alt="Memory 8"><figcaption>Forever us</figcaption></figure>
+        </div>
+        <button class="magic-button" type="button" data-next="story">Our Little Story <span>❤️</span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="story" data-label="Our Story">
+      <div class="section-shell wide">
+        <p class="eyebrow">Chapter by chapter</p>
+        <h2>Our Little Story <span>❤️</span></h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-heart">♥</div>
+            <div class="timeline-card"><span>01</span><h3>The Beginning</h3><p contenteditable="true" spellcheck="false">The first chapter that led me to you, and to a love I treasure more every day.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-heart">♥</div>
+            <div class="timeline-card"><span>02</span><h3>Our Beautiful Moments</h3><p contenteditable="true" spellcheck="false">All the laughs, little adventures, and ordinary moments that became extraordinary with you.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-heart">♥</div>
+            <div class="timeline-card"><span>03</span><h3>The Memories I Treasure</h3><p contenteditable="true" spellcheck="false">The moments that live in my heart and remind me how lucky I am to have you.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-heart">♥</div>
+            <div class="timeline-card"><span>04</span><h3>More Memories to Come</h3><p contenteditable="true" spellcheck="false">A lifetime of new stories, shared dreams, and beautiful tomorrows waiting for us.</p></div>
+          </article>
+        </div>
+        <button class="magic-button" type="button" data-next="cake">Make a Wish <span>🎂</span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="cake" data-label="Cake">
+      <div class="section-shell narrow">
+        <p class="eyebrow">A wish from the heart</p>
+        <h2>Make a Wish, Sudu Ayya! <span>🎂</span></h2>
+        <div class="balloons" aria-hidden="true"><i>🎈</i><i>🎈</i><i>🎈</i><i>🎈</i></div>
+        <div class="cake" aria-label="Birthday cake">
+          <div class="candles"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><span></span><span></span><span></span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <button class="magic-button" id="blow-candles" type="button">Blow the Candles <span>✨</span></button>
+        <p class="wish-message" id="wish-message">May all your dreams come true, Sudu Ayya! ❤️</p>
+      </div>
+    </section>
+
+    <section class="panel" id="final" data-label="Forever">
+      <div class="section-shell narrow final-content">
+        <div class="glowing-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">With all my love</p>
+        <h2>Happy Birthday, My Sudu Ayya! <span>❤️</span></h2>
+        <p class="final-message">One more year of your beautiful life, and I hope this year brings you everything you deserve.<br><br>Thank you for being my special person.<br><br>Keep smiling, keep shining, and never forget how much you mean to me.<br><br>I wish I could make every day as special as you make my life.<br><br>Love you always! ❤️</p>
+        <button class="magic-button" id="replay" type="button">Replay Our Surprise <span>❤️</span></button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="section-dots" aria-label="Surprise sections">
+    <button data-target="welcome" class="active" aria-label="Welcome"></button>
+    <button data-target="envelope" aria-label="Envelope"></button>
+    <button data-target="letter" aria-label="Letter"></button>
+    <button data-target="memories" aria-label="Memories"></button>
+    <button data-target="story" aria-label="Story"></button>
+    <button data-target="cake" aria-label="Cake"></button>
+    <button data-target="final" aria-label="Final message"></button>
+  </nav>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" aria-label="Close photo">×</button>
+    <img src="" alt="">
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
